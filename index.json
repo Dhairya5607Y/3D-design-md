@@ -1,0 +1,950 @@
+[
+ {
+  "slug": "14islands",
+  "name": "14islands",
+  "url": "https://www.14islands.com/",
+  "kind": "Design & technology agency",
+  "tagline": "Premium editorial agency site: big tight sans headlines, switchable page themes, calm 1s transitions.",
+  "palette": [
+   {
+    "name": "white",
+    "hex": "#ffffff",
+    "role": "default theme background"
+   },
+   {
+    "name": "background",
+    "hex": "#f2f2f2",
+    "role": "soft page background"
+   },
+   {
+    "name": "sand",
+    "hex": "#eae5df",
+    "role": "warm theme background"
+   },
+   {
+    "name": "sand-highlight",
+    "hex": "#a59d92",
+    "role": "sand-theme highlight text"
+   },
+   {
+    "name": "almost-black",
+    "hex": "#070707",
+    "role": "dark theme background / ink"
+   },
+   {
+    "name": "grey-highlight-dark",
+    "hex": "#797979",
+    "role": "muted text on light"
+   },
+   {
+    "name": "grey-highlight-light",
+    "hex": "#a2a2a9",
+    "role": "muted text on dark"
+   },
+   {
+    "name": "aila-purple",
+    "hex": "#a5a9fd",
+    "role": "case-study accent (Aila)"
+   },
+   {
+    "name": "aila-yellow",
+    "hex": "#ffca6b",
+    "role": "case-study accent (Aila)"
+   },
+   {
+    "name": "aila-grey",
+    "hex": "#1f1f1f",
+    "role": "case-study surface"
+   }
+  ],
+  "fonts": [
+   "AftenScreen",
+   "AftenScreenItalic",
+   "BentonSans",
+   "Inter"
+  ],
+  "tech": [
+   "three.js",
+   "React",
+   "Next.js",
+   "Hydra/Active Theory engine",
+   "Sanity CMS"
+  ],
+  "easings": [
+   "cubic-bezier(0.66,0,0.34,1)",
+   "cubic-bezier(0.55,0.055,0.675,0.19)",
+   "cubic-bezier(0.215,0.61,0.355,1)"
+  ],
+  "bytes": 6076,
+  "md": "designs/14islands.design.md",
+  "thumb_kind": "capture"
+ },
+ {
+  "slug": "activetheory",
+  "name": "Active Theory",
+  "url": "https://activetheory.net/",
+  "kind": "Creative digital experiences studio (since 2012)",
+  "tagline": "A fully WebGL site: the DOM is an empty #Stage; everything is a scene on the studio's own Hydra engine.",
+  "palette": [
+   {
+    "name": "stage-black",
+    "hex": "#000000",
+    "role": "page and loader background"
+   },
+   {
+    "name": "white",
+    "hex": "#ffffff",
+    "role": "UI text"
+   },
+   {
+    "name": "ice",
+    "hex": "#e5f1ff",
+    "role": "cool highlight in scene config"
+   },
+   {
+    "name": "sky",
+    "hex": "#7dc2f0",
+    "role": "scene accent"
+   },
+   {
+    "name": "violet",
+    "hex": "#B38AFF",
+    "role": "scene accent"
+   },
+   {
+    "name": "magenta-violet",
+    "hex": "#C64DFF",
+    "role": "scene accent"
+   },
+   {
+    "name": "neon-magenta",
+    "hex": "#d600ff",
+    "role": "particle/light accent"
+   },
+   {
+    "name": "indigo",
+    "hex": "#422EA3",
+    "role": "deep accent"
+   },
+   {
+    "name": "teal",
+    "hex": "#84C8C3",
+    "role": "scene accent"
+   },
+   {
+    "name": "pale-teal",
+    "hex": "#b4e0e3",
+    "role": "scene accent"
+   }
+  ],
+  "fonts": [
+   "nbarchitekt"
+  ],
+  "tech": [],
+  "easings": [],
+  "bytes": 3950,
+  "md": "designs/activetheory.design.md",
+  "thumb_kind": "generated"
+ },
+ {
+  "slug": "bizar",
+  "name": "Bizarro",
+  "url": "https://bizar.ro/",
+  "kind": "Creative technologist portfolio (Luis Bizarro)",
+  "tagline": "Radical minimum: black screen, one WebGPU canvas, two lines of 14px Inter, project index as text.",
+  "palette": [
+   {
+    "name": "black",
+    "hex": "#000000",
+    "role": "background"
+   },
+   {
+    "name": "text",
+    "hex": "#f2f2f2",
+    "role": "all text"
+   },
+   {
+    "name": "text-muted",
+    "hex": "#f2f2f273",
+    "role": "secondary text (45% alpha)"
+   }
+  ],
+  "fonts": [
+   "Inter"
+  ],
+  "tech": [
+   "Vite",
+   "WebGPU",
+   "Howler/WebAudio"
+  ],
+  "easings": [
+   "cubic-bezier(.19,1,.22,1)"
+  ],
+  "bytes": 4009,
+  "md": "designs/bizar.design.md",
+  "thumb_kind": "capture"
+ },
+ {
+  "slug": "byotone",
+  "name": "Byotone",
+  "url": "https://byotone.com/",
+  "kind": "Live frequency / sound-bath experiences",
+  "tagline": "Calm dark wellness site: lowercase-feeling General Sans, mono labels, orbiting pastel \"frequency\" colours, chapter navigation A to H.",
+  "palette": [
+   {
+    "name": "bg",
+    "hex": "#191a1e",
+    "role": "page background (theme-color)"
+   },
+   {
+    "name": "black",
+    "hex": "#000000",
+    "role": "deep surfaces"
+   },
+   {
+    "name": "white",
+    "hex": "#ffffff",
+    "role": "text"
+   },
+   {
+    "name": "periwinkle",
+    "hex": "#a2a7ff",
+    "role": "frequency accent"
+   },
+   {
+    "name": "aqua",
+    "hex": "#89eefa",
+    "role": "frequency accent"
+   },
+   {
+    "name": "mint",
+    "hex": "#acffce",
+    "role": "frequency accent"
+   },
+   {
+    "name": "butter",
+    "hex": "#ffe990",
+    "role": "frequency accent"
+   },
+   {
+    "name": "pink",
+    "hex": "#f4a2c3",
+    "role": "frequency accent"
+   },
+   {
+    "name": "red",
+    "hex": "#e72942",
+    "role": "alert / record accent"
+   }
+  ],
+  "fonts": [
+   "General Sans",
+   "Montiac Mono",
+   "Space Mono"
+  ],
+  "tech": [
+   "Lenis smooth scroll",
+   "Astro",
+   "Hydra/Active Theory engine",
+   "Howler/WebAudio",
+   "Sanity CMS"
+  ],
+  "easings": [
+   "cubic-bezier(.165,.84,.44,1)",
+   "cubic-bezier(.76,0,.24,1)",
+   "cubic-bezier(.33,1,.68,1)"
+  ],
+  "bytes": 5089,
+  "md": "designs/byotone.design.md",
+  "thumb_kind": "capture"
+ },
+ {
+  "slug": "fauna",
+  "name": "Fauna Robotics",
+  "url": "https://faunarobotics.com/",
+  "kind": "Humanoid robot platform (Sprout)",
+  "tagline": "Friendly hardware brand on Webflow: warm cream and near-black red, rounded 2rem cards, orange accent.",
+  "palette": [
+   {
+    "name": "white-900",
+    "hex": "#f8f0e3",
+    "role": "warm off-white text/background"
+   },
+   {
+    "name": "black-900",
+    "hex": "#180102",
+    "role": "red-tinted black ink"
+   },
+   {
+    "name": "cream",
+    "hex": "#ece4d7",
+    "role": "surface"
+   },
+   {
+    "name": "orange",
+    "hex": "#f16b46",
+    "role": "primary accent / CTA"
+   },
+   {
+    "name": "brown",
+    "hex": "#473e31",
+    "role": "dark neutral"
+   },
+   {
+    "name": "ink-20",
+    "hex": "#18010233",
+    "role": "hairline borders (20% alpha)"
+   },
+   {
+    "name": "white",
+    "hex": "#ffffff",
+    "role": "cards"
+   },
+   {
+    "name": "grey-ddd",
+    "hex": "#dddddd",
+    "role": "dividers"
+   }
+  ],
+  "fonts": [
+   "ABC Maxi",
+   "Matter",
+   "webflow-icons"
+  ],
+  "tech": [
+   "GSAP",
+   "Rive",
+   "Webflow",
+   "Hydra/Active Theory engine",
+   "Howler/WebAudio",
+   "Splide carousel",
+   "jQuery"
+  ],
+  "easings": [
+   "cubic-bezier(.47,0,.745,.715)",
+   "cubic-bezier(.25,.46,.45,.94)",
+   "cubic-bezier(.215,.61,.355,1)"
+  ],
+  "bytes": 4901,
+  "md": "designs/fauna.design.md",
+  "thumb_kind": "capture"
+ },
+ {
+  "slug": "fresque",
+  "name": "La fresque Ruinart",
+  "url": "https://fresque.ruinart.com/",
+  "kind": "Interactive champagne fresco by Ruinart",
+  "tagline": "Luxury explorable illustration: Tailwind UI chrome over a huge drawn fresco, gold and olive palette, handwritten Caveat notes.",
+  "palette": [
+   {
+    "name": "black",
+    "hex": "#282823",
+    "role": "rgb(40,40,35) default ink"
+   },
+   {
+    "name": "true-black",
+    "hex": "#000000",
+    "role": "overlays"
+   },
+   {
+    "name": "dark-grey",
+    "hex": "#585852",
+    "role": "secondary ink"
+   },
+   {
+    "name": "dark-neige",
+    "hex": "#f0e8df",
+    "role": "warm snow background"
+   },
+   {
+    "name": "light-beige",
+    "hex": "#f8f3ee",
+    "role": "page light"
+   },
+   {
+    "name": "gold",
+    "hex": "#c4ab8e",
+    "role": "Ruinart gold accent"
+   },
+   {
+    "name": "green",
+    "hex": "#5e6426",
+    "role": "olive green"
+   },
+   {
+    "name": "gradient-1",
+    "hex": "#e6df96",
+    "role": "gradient start (rgb 230,223,150)"
+   },
+   {
+    "name": "gradient-2",
+    "hex": "#8c9446",
+    "role": "gradient end (rgb 140,148,70)"
+   },
+   {
+    "name": "white",
+    "hex": "#ffffff",
+    "role": "text on art"
+   }
+  ],
+  "fonts": [
+   "Caveat",
+   "Montserrat",
+   "Version C"
+  ],
+  "tech": [
+   "GSAP",
+   "Lottie",
+   "Vite",
+   "Hydra/Active Theory engine"
+  ],
+  "easings": [
+   "cubic-bezier(.5,0,0,1)",
+   "cubic-bezier(.88,0,.12,1)",
+   "cubic-bezier(0,0,0,1)"
+  ],
+  "bytes": 4062,
+  "md": "designs/fresque.design.md",
+  "thumb_kind": "capture"
+ },
+ {
+  "slug": "igloo",
+  "name": "Igloo Inc.",
+  "url": "https://www.igloo.inc/",
+  "kind": "Onchain consumer-brand / community company",
+  "tagline": "Icy, cinematic WebGL scroll experience: cold greys and frost blues, mono type, 18 designed sound cues.",
+  "palette": [
+   {
+    "name": "white",
+    "hex": "#ffffff",
+    "role": "UI text"
+   },
+   {
+    "name": "frost-1",
+    "hex": "#e1e6f1",
+    "role": "ice highlight"
+   },
+   {
+    "name": "frost-2",
+    "hex": "#d1e3ff",
+    "role": "ice tint"
+   },
+   {
+    "name": "frost-3",
+    "hex": "#c9d0df",
+    "role": "ice mid"
+   },
+   {
+    "name": "slate-light",
+    "hex": "#a7b2d6",
+    "role": "blue-grey"
+   },
+   {
+    "name": "slate",
+    "hex": "#a0a5b1",
+    "role": "grey"
+   },
+   {
+    "name": "slate-dark",
+    "hex": "#6a6f7d",
+    "role": "muted"
+   },
+   {
+    "name": "graphite",
+    "hex": "#4c4f53",
+    "role": "dark grey"
+   },
+   {
+    "name": "indigo-night",
+    "hex": "#3c3c54",
+    "role": "deep shadow tint"
+   },
+   {
+    "name": "black",
+    "hex": "#000000",
+    "role": "void"
+   }
+  ],
+  "fonts": [],
+  "tech": [
+   "three.js",
+   "Vite",
+   "Draco geometry",
+   "KTX2/Basis textures",
+   "Postprocessing",
+   "Howler/WebAudio",
+   "MSDF text"
+  ],
+  "easings": [],
+  "bytes": 3481,
+  "md": "designs/igloo.design.md",
+  "thumb_kind": "generated"
+ },
+ {
+  "slug": "lusion",
+  "name": "Lusion",
+  "url": "https://lusion.co/",
+  "kind": "Award-winning 3D & interactive web studio",
+  "tagline": "White, electric-blue and lime studio site: huge 8vw uppercase headlines, 20px radii, a 12-column grid with 2vw gaps.",
+  "palette": [
+   {
+    "name": "white",
+    "hex": "#ffffff",
+    "role": "page"
+   },
+   {
+    "name": "off-white",
+    "hex": "#f0f1fa",
+    "role": "tinted surface / text on dark"
+   },
+   {
+    "name": "dark-white",
+    "hex": "#e4e6ef",
+    "role": "dividers"
+   },
+   {
+    "name": "black",
+    "hex": "#000000",
+    "role": "ink"
+   },
+   {
+    "name": "blue",
+    "hex": "#1a2ffb",
+    "role": "brand blue"
+   },
+   {
+    "name": "header-blue",
+    "hex": "#0016ec",
+    "role": "header accent"
+   },
+   {
+    "name": "dark-blue",
+    "hex": "#071bdf",
+    "role": "pressed blue"
+   },
+   {
+    "name": "green",
+    "hex": "#c1ff00",
+    "role": "lime highlight"
+   },
+   {
+    "name": "red",
+    "hex": "#ff4c41",
+    "role": "warm accent"
+   },
+   {
+    "name": "purple",
+    "hex": "#8832f7",
+    "role": "accent"
+   },
+   {
+    "name": "grey-blue",
+    "hex": "#2b2e3a",
+    "role": "dark surface"
+   },
+   {
+    "name": "error",
+    "hex": "#e90000",
+    "role": "error"
+   }
+  ],
+  "fonts": [
+   "Aeonik",
+   "IBMPlexMono",
+   "LusionMono"
+  ],
+  "tech": [
+   "three.js",
+   "Astro",
+   "WebGPU",
+   "Postprocessing",
+   "Howler/WebAudio"
+  ],
+  "easings": [
+   "cubic-bezier(.4,0,.1,1)",
+   "cubic-bezier(.35,0,0,1)",
+   "cubic-bezier(.1,0,.1,1)"
+  ],
+  "bytes": 5138,
+  "md": "designs/lusion.design.md",
+  "thumb_kind": "generated"
+ },
+ {
+  "slug": "makemepulse",
+  "name": "makemepulse",
+  "url": "https://www.makemepulse.com/",
+  "kind": "Global creative studio (France)",
+  "tagline": "Dark premium studio site with violet pulse accent, Biotif body and Beatrice Display Light headlines.",
+  "palette": [
+   {
+    "name": "black",
+    "hex": "#000000",
+    "role": "page"
+   },
+   {
+    "name": "near-black",
+    "hex": "#0f0f0f",
+    "role": "surface"
+   },
+   {
+    "name": "white",
+    "hex": "#ffffff",
+    "role": "text"
+   },
+   {
+    "name": "off-white",
+    "hex": "#f2f2f2",
+    "role": "light sections"
+   },
+   {
+    "name": "grey",
+    "hex": "#bcbec0",
+    "role": "secondary text"
+   },
+   {
+    "name": "light-grey",
+    "hex": "#e3e3e3",
+    "role": "borders on light"
+   },
+   {
+    "name": "slate",
+    "hex": "#a0aec0",
+    "role": "tertiary"
+   },
+   {
+    "name": "violet",
+    "hex": "#896fff",
+    "role": "pulse accent"
+   },
+   {
+    "name": "coral",
+    "hex": "#ea6161",
+    "role": "alert / hot accent"
+   },
+   {
+    "name": "mid-grey",
+    "hex": "#7a7a7a",
+    "role": "muted"
+   }
+  ],
+  "fonts": [
+   "Beatrice Display",
+   "Biotif"
+  ],
+  "tech": [
+   "three.js",
+   "GSAP",
+   "Lenis smooth scroll",
+   "Lottie",
+   "Nuxt/Vue",
+   "Draco geometry",
+   "Hydra/Active Theory engine",
+   "Howler/WebAudio"
+  ],
+  "easings": [
+   "cubic-bezier(.4,0,.2,1)",
+   "cubic-bezier(.66,0,.34,1)",
+   "cubic-bezier(.26,1,.48,1)"
+  ],
+  "bytes": 5559,
+  "md": "designs/makemepulse.design.md",
+  "thumb_kind": "capture"
+ },
+ {
+  "slug": "ofhorse",
+  "name": "Of/Horse",
+  "url": "https://exhibition.ofhorse.se/",
+  "kind": "Scroll-driven 3D exhibition on equine arena surfaces",
+  "tagline": "Museum-like exhibition: warm paper background, ink-black type, serif italics, 8-11px mono micro-labels, numbered stations.",
+  "palette": [
+   {
+    "name": "paper",
+    "hex": "#efeee9",
+    "role": "theme-color / page"
+   },
+   {
+    "name": "ink",
+    "hex": "#171713",
+    "role": "dark text"
+   },
+   {
+    "name": "black",
+    "hex": "#000000",
+    "role": "text"
+   },
+   {
+    "name": "white",
+    "hex": "#ffffff",
+    "role": "light text on dark"
+   },
+   {
+    "name": "black-30",
+    "hex": "#0000004d",
+    "role": "30% hairlines"
+   },
+   {
+    "name": "white-35",
+    "hex": "#ffffff59",
+    "role": "35% overlays"
+   },
+   {
+    "name": "white-70",
+    "hex": "#ffffffb3",
+    "role": "70% text on dark"
+   }
+  ],
+  "fonts": [
+   "Geist",
+   "Geist Fallback",
+   "Geist Mono",
+   "Geist Mono Fallback",
+   "Playfair Display",
+   "Playfair Display Fallback"
+  ],
+  "tech": [
+   "three.js",
+   "Lenis smooth scroll",
+   "React",
+   "Next.js",
+   "WebGPU",
+   "Hydra/Active Theory engine",
+   "Howler/WebAudio"
+  ],
+  "easings": [
+   "cubic-bezier(.4,0,.2,1)"
+  ],
+  "bytes": 4524,
+  "md": "designs/ofhorse.design.md",
+  "thumb_kind": "capture"
+ },
+ {
+  "slug": "oryzo",
+  "name": "Oryzo AI",
+  "url": "https://oryzo.ai/",
+  "kind": "Product microsite - the \"unnecessarily sophisticated cork coaster\" (designed by Lusion)",
+  "tagline": "Satirical AI-product launch: black, cork-orange glow, cream text, Literata serif, DM Mono caps labels, playful interactions.",
+  "palette": [
+   {
+    "name": "black",
+    "hex": "#000000",
+    "role": "page"
+   },
+   {
+    "name": "cream",
+    "hex": "#ffedd7",
+    "role": "text and 40/50/20% alpha ramps"
+   },
+   {
+    "name": "cork-orange",
+    "hex": "#e07010",
+    "role": "primary accent"
+   },
+   {
+    "name": "glow-orange",
+    "hex": "#ff8c00",
+    "role": "glow / pulse (shadow 0 0 10px 3px #ff8c0099, 0 0 60px 45px #e6500a40)"
+   },
+   {
+    "name": "ember",
+    "hex": "#dc5000",
+    "role": "gradient end (rgb 220,80,0)"
+   },
+   {
+    "name": "espresso",
+    "hex": "#100904",
+    "role": "deep brown surface"
+   },
+   {
+    "name": "coral",
+    "hex": "#ff6b6b",
+    "role": "accent / error"
+   },
+   {
+    "name": "cork-brown",
+    "hex": "#6c5f51",
+    "role": "muted text"
+   }
+  ],
+  "fonts": [
+   "DM Mono",
+   "Literata"
+  ],
+  "tech": [
+   "three.js",
+   "Rive",
+   "Astro",
+   "WebGPU",
+   "Postprocessing",
+   "Gaussian splat (.sog/.splat)"
+  ],
+  "easings": [
+   "cubic-bezier(.3,0,.66,-.3)"
+  ],
+  "bytes": 4847,
+  "md": "designs/oryzo.design.md",
+  "thumb_kind": "capture"
+ },
+ {
+  "slug": "resn",
+  "name": "Resn",
+  "url": "https://resn.co.nz/",
+  "kind": "Creative digital agency (Wellington NZ)",
+  "tagline": "Almost no DOM or CSS: a RequireJS loader boots an immersive experience; only background and a loading state are in the page.",
+  "palette": [
+   {
+    "name": "bg",
+    "hex": "#121212",
+    "role": "loading / page background"
+   },
+   {
+    "name": "theme",
+    "hex": "#000000",
+    "role": "theme-color"
+   },
+   {
+    "name": "panel",
+    "hex": "#282828",
+    "role": "rgb(40,40,40) panel"
+   },
+   {
+    "name": "white",
+    "hex": "#ffffff",
+    "role": "text"
+   }
+  ],
+  "fonts": [],
+  "tech": [
+   "three.js",
+   "Postprocessing",
+   "Howler/WebAudio",
+   "RequireJS (legacy)",
+   "jQuery"
+  ],
+  "easings": [],
+  "bytes": 2898,
+  "md": "designs/resn.design.md",
+  "thumb_kind": "generated"
+ },
+ {
+  "slug": "santoni",
+  "name": "Santioni Spirits",
+  "url": "https://santionispirits.com/",
+  "kind": "Ready-to-pour cocktails brand",
+  "tagline": "Playful-luxe WebGL brand site on the Hydra/UIL toolchain: signal red, glass and liquid shaders, rounded display type.",
+  "palette": [
+   {
+    "name": "red",
+    "hex": "#c82924",
+    "role": "brand red / CTA"
+   },
+   {
+    "name": "ink",
+    "hex": "#121212",
+    "role": "page and text"
+   },
+   {
+    "name": "charcoal",
+    "hex": "#1d1d1d",
+    "role": "surface"
+   },
+   {
+    "name": "white",
+    "hex": "#ffffff",
+    "role": "text on dark"
+   },
+   {
+    "name": "grey",
+    "hex": "#cccccc",
+    "role": "secondary"
+   },
+   {
+    "name": "mid-grey",
+    "hex": "#666666",
+    "role": "muted"
+   }
+  ],
+  "fonts": [
+   "Charles Rosie Regular",
+   "GT-Era-Text-Light",
+   "PPNikkeiMaru-Regular",
+   "PPNikkeiMaru-Ultrabold"
+  ],
+  "tech": [
+   "Lottie",
+   "Sanity CMS",
+   "MSDF text"
+  ],
+  "easings": [],
+  "bytes": 3952,
+  "md": "designs/santoni.design.md",
+  "thumb_kind": "generated"
+ },
+ {
+  "slug": "thorgal",
+  "name": "Thorgal",
+  "url": "https://www.thorgal.com/",
+  "kind": "Official universe of the Thorgal comic saga",
+  "tagline": "Norse-fantasy portal: Astro site with 3D GLB \"doors\", dark stone and parchment gold, hand-drawn Artifex display face, sound toggle.",
+  "palette": [
+   {
+    "name": "stone",
+    "hex": "#1b1b1b",
+    "role": "theme-color / dark page"
+   },
+   {
+    "name": "ink",
+    "hex": "#1a1a1a",
+    "role": "text on light"
+   },
+   {
+    "name": "night",
+    "hex": "#22201d",
+    "role": "warm dark surface"
+   },
+   {
+    "name": "smoke",
+    "hex": "#d6d4d1",
+    "role": "light text / panels"
+   },
+   {
+    "name": "parchment",
+    "hex": "#b8a88a",
+    "role": "gold-parchment accent"
+   },
+   {
+    "name": "grey",
+    "hex": "#838383",
+    "role": "muted"
+   },
+   {
+    "name": "black",
+    "hex": "#000000",
+    "role": "overlay base"
+   },
+   {
+    "name": "white",
+    "hex": "#ffffff",
+    "role": "text on dark"
+   }
+  ],
+  "fonts": [
+   "Artifex Hand CF-046c0ff99cd55ef3",
+   "Mulish-9c8e18cc8744f1a9"
+  ],
+  "tech": [
+   "Lenis smooth scroll",
+   "Astro",
+   "Draco geometry",
+   "KTX2/Basis textures",
+   "Barba/Swup transitions"
+  ],
+  "easings": [
+   "cubic-bezier(.4,0,.2,1)",
+   "cubic-bezier(0,0,.2,1)",
+   "cubic-bezier(.4,0,.6,1)"
+  ],
+  "bytes": 5059,
+  "md": "designs/thorgal.design.md",
+  "thumb_kind": "capture"
+ }
+]

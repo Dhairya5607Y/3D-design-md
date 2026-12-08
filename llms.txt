@@ -1,0 +1,32 @@
+# design.md gallery
+
+> Design-system documents (colour, typography, layout, motion, how to recreate) for 14 immersive websites, derived from source code. Fetch the single file you need instead of crawling the HTML gallery.
+
+Base URL: __BASE__
+
+## Index
+
+- [index.json](__BASE__/index.json): machine-readable summary of every site (palette, fonts, easings, tech)
+- [all.design.md](__BASE__/all.design.md): all files concatenated
+
+## Sites
+
+- [14islands](__BASE__/designs/14islands.design.md): Premium editorial agency site: big tight sans headlines, switchable page themes, calm 1s transitions.
+- [Active Theory](__BASE__/designs/activetheory.design.md): A fully WebGL site: the DOM is an empty #Stage; everything is a scene on the studio's own Hydra engine.
+- [Bizarro](__BASE__/designs/bizar.design.md): Radical minimum: black screen, one WebGPU canvas, two lines of 14px Inter, project index as text.
+- [Byotone](__BASE__/designs/byotone.design.md): Calm dark wellness site: lowercase-feeling General Sans, mono labels, orbiting pastel "frequency" colours, chapter navigation A to H.
+- [Fauna Robotics](__BASE__/designs/fauna.design.md): Friendly hardware brand on Webflow: warm cream and near-black red, rounded 2rem cards, orange accent.
+- [La fresque Ruinart](__BASE__/designs/fresque.design.md): Luxury explorable illustration: Tailwind UI chrome over a huge drawn fresco, gold and olive palette, handwritten Caveat notes.
+- [Igloo Inc.](__BASE__/designs/igloo.design.md): Icy, cinematic WebGL scroll experience: cold greys and frost blues, mono type, 18 designed sound cues.
+- [Lusion](__BASE__/designs/lusion.design.md): White, electric-blue and lime studio site: huge 8vw uppercase headlines, 20px radii, a 12-column grid with 2vw gaps.
+- [makemepulse](__BASE__/designs/makemepulse.design.md): Dark premium studio site with violet pulse accent, Biotif body and Beatrice Display Light headlines.
+- [Of/Horse](__BASE__/designs/ofhorse.design.md): Museum-like exhibition: warm paper background, ink-black type, serif italics, 8-11px mono micro-labels, numbered stations.
+- [Oryzo AI](__BASE__/designs/oryzo.design.md): Satirical AI-product launch: black, cork-orange glow, cream text, Literata serif, DM Mono caps labels, playful interactions.
+- [Resn](__BASE__/designs/resn.design.md): Almost no DOM or CSS: a RequireJS loader boots an immersive experience; only background and a loading state are in the page.
+- [Santioni Spirits](__BASE__/designs/santoni.design.md): Playful-luxe WebGL brand site on the Hydra/UIL toolchain: signal red, glass and liquid shaders, rounded display type.
+- [Thorgal](__BASE__/designs/thorgal.design.md): Norse-fantasy portal: Astro site with 3D GLB "doors", dark stone and parchment gold, hand-drawn Artifex display face, sound toggle.
+
+## Optional
+
+- [Human gallery](__BASE__/index.html)
+- [Agent instructions](__BASE__/ai.html)
